@@ -1,0 +1,49 @@
+.navbar {
+    background: var(--bg);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.navbar-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1rem 0 1.25rem;
+}
+
+.navbar-logo {
+    height: 70px;
+    width: auto;
+
+    margin-bottom: 0.75rem;
+
+    transition: var(--transition);
+}
+
+.navbar-logo:hover {
+    transform: scale(1.03);
+}
+
+.navbar-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+
+    font-weight: 300;
+
+    letter-spacing: -0.03em;
+
+    margin-bottom: 0.5rem;
+
+    margin-bottom: 0.25rem;
+}
+
+.navbar-tagline {
+    font-size: 1rem;
+
+    color: var(--muted);
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 0.75rem;
+}
