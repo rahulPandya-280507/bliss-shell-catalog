@@ -66,3 +66,8 @@ h4 {
     width: min(92%, var(--container));
     margin-inline: auto;
 }
+
+html,
+body {
+  overflow-x: hidden;
+}
